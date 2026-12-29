@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Brazilian Portuguese verbs. The front asks ("falar", eu, presente), the back
+# Brazilian Portuguese verbs, translated into French. The front asks ("falar", eu, presente), the back
 # answers ("eu falo") with the rest of the tense underneath.
 # Add your own verbs and tenses to portuguese-verbs.txt.
 HERE=${0:A:h}
@@ -46,7 +46,7 @@ draw() {
   else
     say=$verb
     big "$verb"
-    center $UNDER "$english" "$DIM"
+    center $UNDER "$french" "$DIM"
     center $((UNDER + (columns ? 2 : 1))) "$person · $tense" "$BOLD"
   fi
 }
@@ -56,7 +56,7 @@ until alone; do
   i=$((RANDOM % $#cards + 1))
   (( i == last && $#cards > 1 )) && continue
   last=$i
-  IFS='|' read -r verb english tense f1 f2 f3 f4 <<< "$cards[i]"
+  IFS='|' read -r verb french tense f1 f2 f3 f4 <<< "$cards[i]"
   forms=("$f1" "$f2" "$f3" "$f4")
   asked=$((RANDOM % 7 + 1))
   person=${people[asked]%/*}; (( RANDOM % 2 )) && person=${people[asked]#*/} # ele or ela

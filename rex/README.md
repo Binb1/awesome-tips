@@ -52,12 +52,12 @@ toggles in the command palette (`cmd+p`):
   then `space` turns it, `s` says the word, `q` closes it. Add words to
   `~/.config/rex/bricks/thai-cards.txt` (`thai|sound|english`); `apply.sh` never
   overwrites that file.
-- **Portuguese Teacher: On / Off** does the same for Brazilian verbs, just below
-  the Thai card. The front asks (`falar`, `a gente · presente`), the back answers
+- **Portuguese Teacher: On / Off** does the same for Brazilian verbs, translated
+  into French, just below the Thai card. The front asks (`falar`, `a gente · presente`), the back answers
   (`a gente fala`) with the whole tense, from `eu` to
   `eles/elas`. Same keys. It comes with 35 verbs in
   the presente, pretérito perfeito and imperfeito. Add verbs or tenses to
-  `portuguese-verbs.txt` (`verb|english|tense|eu|você|nós|vocês`), which is
+  `portuguese-verbs.txt` (`verb|french|tense|eu|você|nós|vocês`), which is
   never overwritten either.
 
 The teachers share `teacher.lua` (when to show a card), `teacher-toggle.lua` and
