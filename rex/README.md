@@ -15,23 +15,9 @@ session, shell and agent running.
   `latte-custom` (light) and `mocha-custom` (dark), same colours as the Ghostty
   themes in `../ghostty/themes/`, including the orange `#F8BC82` / pink
   `#FFA9E7` cursors.
-- `tabnum.lua` — numbers every tab across all sessions of a host, in sidebar order:
-  `1. Rex setup customisation`, `2. Fodmap-app`, `3. Fodmap-backend`, ... It
-  renumbers on every new, closed, moved or renamed tab and session. Tabs you
-  named keep their name. Unnamed tabs follow their focused pane's terminal
-  title live, without the spinner glyph or the `user@host:` prefix. Renaming a
-  tab to an empty name makes it follow the title again. Runs as
-  `rex do tabnum.lua --all` under the LaunchAgent
-  `com.awesome-tips.rex-tabnum`, straight from this repo; it exits when the
-  file changes so a `git pull` takes effect within seconds. Log:
-  `~/Library/Logs/rex-tabnum.log`.
-  Numbering is per host: run `setup.sh` (or `rex/apply.sh`) on every machine
-  that runs a Rex server you connect to, such as the Mac mini over Tailscale.
-  Each copy numbers its own server's tabs from 1, the labels are shared by
-  every client, and the copy keeps working while the other machines sleep.
 - `apply.sh` — installs all of it: copies `init.lua` (reloaded live with
   `rex config reload`), writes the themes and the preferences below with
-  `defaults`, and (re)loads the tab-numbering LaunchAgent.
+  `defaults`.
 
 ## Preferences the script sets
 

@@ -27,7 +27,7 @@ once so its server and `rex` CLI exist.
 | Ghostty config + `latte-custom`/`mocha-custom` themes + icons | `~/.config/ghostty/` | validates with `ghostty +validate-config`; removes the in-app theme override if one exists |
 | Herdr config | `~/.config/herdr/config.toml` | preserves the `# >>> herdr-ghostty-sidebar` block the sidebar plugin appends; reloads the server |
 | Zed themes `Latte Custom` / `Mocha Custom` | `~/.config/zed/themes/` + `settings.json` theme keys | copies, never symlinks (Zed only hot-reloads on events inside that folder) |
-| Rex keybindings, themes, preferences, tab numbering | `~/.config/rex/init.lua` + `defaults com.superlogical.rex` + LaunchAgent `com.awesome-tips.rex-tabnum` | via `rex/apply.sh`; app must be quit/reopened for themes; numbering runs `rex/tabnum.lua` from the repo; run it on every Rex host (numbers are per host) |
+| Rex keybindings, themes, preferences | `~/.config/rex/init.lua` + `defaults com.superlogical.rex` | via `rex/apply.sh`; app must be quit/reopened |
 | Shell helpers + cursor hook | one `source` line appended to `~/.zshrc` | `zsh/awesome-tips.zsh`; `zsh/.zshrc` is the reference full file (oh-my-zsh, plugins) |
 | Vim | `~/.vimrc` | |
 | Claude Code statusline, agents, commands | `~/.claude/settings.json`, `~/.claude/agents`, `~/.claude/commands` | statusline points at the repo script |
@@ -59,7 +59,6 @@ once so its server and `rex` CLI exist.
 herdr status                       # server running, no "server_binary_stale"
 ls ~/.config/zed/themes            # latte-custom.json mocha-custom.json
 defaults read com.superlogical.rex Workspace.darkUsesExtendedThemePalette   # 1
-launchctl print gui/$(id -u)/com.awesome-tips.rex-tabnum | grep state     # running; tabs read "1. …", "2. …"
 zsh -ic 'whence -f _theme_cursor h >/dev/null && echo ok'
 ```
 
