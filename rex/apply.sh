@@ -57,5 +57,36 @@ defaults write "$APP" Workspace.usesPaneGlass -bool false
 defaults write "$APP" Workspace.inactivePaneFadeMode -string none
 
 rex config reload >/dev/null 2>&1 || true
-echo "Rex: init.lua installed and reloaded; themes + preferences written."
+
+# Tab numbering ("1. Rex setup", "2. Fodmap-app", ...): a LaunchAgent keeps
+# `rex do tabnum.lua --all` running from this repo. The script exits when the
+# file changes (git pull) and launchd restarts it on the new version.
+LABEL=com.awesome-tips.rex-tabnum
+PLIST=~/Library/LaunchAgents/$LABEL.plist
+mkdir -p ~/Library/LaunchAgents ~/Library/Logs
+cat > "$PLIST" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>$LABEL</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>$(command -v rex)</string>
+    <string>do</string>
+    <string>$D/tabnum.lua</string>
+    <string>--all</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>5</integer>
+  <key>StandardOutPath</key><string>$HOME/Library/Logs/rex-tabnum.log</string>
+  <key>StandardErrorPath</key><string>$HOME/Library/Logs/rex-tabnum.log</string>
+</dict>
+</plist>
+EOF
+launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$PLIST"
+
+echo "Rex: init.lua installed and reloaded; themes + preferences written; tab numbering running."
 echo "Quit and reopen Rex to apply the theme changes (sessions survive)."
