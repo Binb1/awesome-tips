@@ -3,24 +3,28 @@
 # answers ("eu falo") with the rest of the tense underneath.
 # Add your own verbs and tenses to portuguese-verbs.txt.
 HERE=${0:A:h}
-TITLE="Portuguese teacher" VOICE=Luciana COLOR="31;157;85" SIDE=6 BELOW=4
+TITLE="Portuguese teacher" VOICE=Luciana COLOR="31;157;85" BELOW=6
+THINK=8 READ=14 # seconds for the front, and for the back
 source $HERE/cards.sh
 cards=("${(@f)$(grep '^[^#].*|' $HERE/portuguese-verbs.txt)}")
 
-# Who shares which form. In Brazil "a gente" (we) goes with the form of "você".
-who=("eu" "você|ele|ela|a gente" "nós" "vocês|eles|elas")
+# Everybody, and which form they take. In Brazil "a gente" (we) goes with the form of "você".
+people=(eu tu você ele/ela "a gente" nós vocês eles/elas)
+form=(1 2 3 3 3 4 5 5)
 
-table() { # the whole tense, two by two, with the answer in color
-  local names=(eu você nós vocês) cell=() left=0 right=0 n row
-  for n in {1..4}; do cell[n]="$names[n] $forms[n]"; done
-  left=$(( $#cell[1] > $#cell[2] ? $#cell[1] : $#cell[2] ))
-  right=$(( $#cell[3] > $#cell[4] ? $#cell[3] : $#cell[4] ))
+table() { # the whole tense in two columns, with the answer in color
+  local cell=() left=0 right=0 n row
+  for n in {1..8}; do
+    cell[n]="$people[n] $forms[form[n]]"
+    if (( n <= 4 )); then (( $#cell[n] > left )) && left=$#cell[n]
+    else (( $#cell[n] > right )) && right=$#cell[n]; fi
+  done
   local pad=$(( (COLS - left - right - 4) / 2 ))
   (( pad < 0 || TOP + BIG + BELOW > ROWS - 2 )) && return # too small for it
-  for row in 1 2; do
+  for row in {1..4}; do
     printf '\e[%d;%dH' $((TOP + BIG + 2 + row)) $((pad + 1))
-    for n in $row $((row + 2)); do
-      (( n == slot )) && printf %s "$BOLD$INK" || printf %s "$DIM"
+    for n in $row $((row + 4)); do
+      (( n == asked )) && printf %s "$BOLD$INK" || printf %s "$DIM"
       printf '%s%s' "$cell[n]" "$OFF"
       (( n == row )) && printf '%*s' $((left - $#cell[n] + 4)) ''
     done
@@ -30,7 +34,7 @@ table() { # the whole tense, two by two, with the answer in color
 draw() {
   wipe
   if (( open )); then
-    say="$person $forms[slot]"
+    say="$person $forms[form[asked]]"
     big "$say"
     center $((TOP + BIG + 1)) "$verb · $tense" "$DIM"
     table
@@ -47,10 +51,10 @@ until alone; do
   i=$((RANDOM % $#cards + 1))
   (( i == last && $#cards > 1 )) && continue
   last=$i
-  IFS='|' read -r verb english tense f1 f2 f3 f4 <<< "$cards[i]"
-  forms=("$f1" "$f2" "$f3" "$f4")
-  slot=$((RANDOM % 4 + 1))
-  people=("${(@s:|:)who[slot]}"); person=$people[RANDOM%$#people+1]
-  open=0; draw; turn
-  open=1; draw; turn
+  IFS='|' read -r verb english tense f1 f2 f3 f4 f5 <<< "$cards[i]"
+  forms=("$f1" "$f2" "$f3" "$f4" "$f5")
+  asked=$((RANDOM % 8 + 1))
+  person=${people[asked]%/*}; (( RANDOM % 2 )) && person=${people[asked]#*/} # ele or ela
+  open=0 SIDE=$THINK; draw; turn
+  open=1 SIDE=$READ; draw; turn
 done

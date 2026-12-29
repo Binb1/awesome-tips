@@ -25,7 +25,7 @@ measure() {
   while read -s -t 0.2 -k 1 c; do r+=$c; [[ $c == t ]] && break; done
   CH=16 CW=8; [[ $r =~ '6;([0-9]+);([0-9]+)t' ]] && CH=$match[1] CW=$match[2]
   BIG=$(( ROWS >= 13 ? 5 : ROWS >= 9 ? 4 : 3 ))   # rows for the big word
-  TOP=$(( (ROWS - BIG - 5) / 2 + 1 ))
+  TOP=$(( (ROWS - BIG - BELOW - 3) / 2 + 1 ))
   local lowest=$((ROWS - 2 - BIG - BELOW)) # stay clear of the time bar
   (( TOP > lowest )) && TOP=$lowest; (( TOP < 1 )) && TOP=1
 }
