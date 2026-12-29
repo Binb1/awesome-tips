@@ -33,3 +33,8 @@ rex.bind("alt+shift+9", "client.tab.goto", { index = 9 })
 
 -- Herdr: ~/.config/herdr/config.toml:77 cmd+p opened the binb1.palette command palette
 rex.bind("cmd+p", "client.palette.toggle")
+
+-- My bricks: they show up in the command palette (cmd+p)
+local bricks = os.getenv("HOME") .. "/.config/rex/bricks/"
+dofile(bricks .. "thai-teacher-toggle.lua")  -- "Thai Teacher: On / Off"
+dofile(bricks .. "pixelate-toggle.lua")     -- "Pixelate: On / Off"
