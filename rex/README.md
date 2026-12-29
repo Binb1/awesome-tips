@@ -37,12 +37,12 @@ Rex keeps everything except keybindings in `defaults` under
 
 ## Bricks
 
-Small Lua plugins in `bricks/`, loaded at the end of `init.lua`. Both are
+Small Lua plugins in `bricks/`, loaded at the end of `init.lua`. All are
 toggles in the command palette (`cmd+p`):
 
 - **Pixelate: On / Off** scrambles the text of every pane but the active one,
-  plus project and tab names. Icons, machine names, the palette and the Thai
-  cards stay clear. It's a click-through overlay (`src/pixelate.swift`) on top
+  plus project and tab names. Icons, machine names, the palette and the
+  flashcards stay clear. It's a click-through overlay (`src/pixelate.swift`) on top
   of the Rex window, and it needs the Screen Recording permission.
   Share your **full screen**, not just the Rex window: the overlay is a separate
   window, so a window-only share shows everything. New text can also show for a
@@ -52,6 +52,15 @@ toggles in the command palette (`cmd+p`):
   then `space` turns it, `s` says the word, `q` closes it. Add words to
   `~/.config/rex/bricks/thai-cards.txt` (`thai|sound|english`); `apply.sh` never
   overwrites that file.
+- **Portuguese Teacher: On / Off** does the same for Brazilian verbs, just below
+  the Thai card. The front asks (`falar`, `a gente · presente`), the back answers
+  (`a gente fala`) with the rest of the tense. Same keys. It comes with 35 verbs in
+  the presente, pretérito perfeito and imperfeito. Add verbs or tenses to
+  `portuguese-verbs.txt` (`verb|english|tense|eu|você|nós|vocês`), which is
+  never overwritten either.
+
+The teachers share `teacher.lua` (when to show a card), `teacher-toggle.lua` and
+`cards.sh` (how it's drawn), so another language is three tiny files and a word list.
 
 `apply.sh` builds the two Swift helpers with `swiftc`, so it needs the Xcode
 command line tools.

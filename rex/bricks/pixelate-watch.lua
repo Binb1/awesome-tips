@@ -1,6 +1,6 @@
 -- Tells the overlay which pane is active: one line of JSON per session,
 -- each time something changes.
-local KEEP = { ["Thai teacher"] = true } -- panes to never hide, by label
+local KEEP = { ["Thai teacher"] = true, ["Portuguese teacher"] = true } -- panes to never hide, by label
 local last, pending = {}, {}
 
 local function report(sid)
