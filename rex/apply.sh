@@ -16,8 +16,10 @@ mkdir -p ~/.config/rex
 B=~/.config/rex/bricks
 mkdir -p "$B/src" "$B/bin"
 cp "$D"/bricks/*.lua "$D"/bricks/*.sh "$B/"
-[ -f "$B/thai-cards.txt" ] || cp "$D/bricks/thai-cards.txt" "$B/" # keep your own words
-for name in pixelate thai-png; do
+for f in thai-cards.txt portuguese-verbs.txt; do # keep your own words
+  [ -f "$B/$f" ] || cp "$D/bricks/$f" "$B/"
+done
+for name in pixelate big-word; do
   src="$D/bricks/src/$name.swift"
   # Only rebuild when the source changed.
   if [ -x "$B/bin/$name" ] && cmp -s "$src" "$B/src/$name.swift"; then continue; fi

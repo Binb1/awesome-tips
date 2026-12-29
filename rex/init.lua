@@ -37,4 +37,5 @@ rex.bind("cmd+p", "client.palette.toggle")
 -- My bricks: they show up in the command palette (cmd+p)
 local bricks = os.getenv("HOME") .. "/.config/rex/bricks/"
 dofile(bricks .. "thai-teacher-toggle.lua")  -- "Thai Teacher: On / Off"
+dofile(bricks .. "portuguese-teacher-toggle.lua") -- "Portuguese Teacher: On / Off"
 dofile(bricks .. "pixelate-toggle.lua")     -- "Pixelate: On / Off"

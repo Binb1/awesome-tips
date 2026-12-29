@@ -1,13 +1,15 @@
-// Draws a Thai word as a crisp transparent PNG and prints it in base64,
+// Draws a word as a crisp transparent PNG and prints it in base64,
 // so the terminal can show it bigger than its own font.
-// usage: thai-png WORD HEIGHT_PX MAX_WIDTH_PX  ->  "WIDTH HEIGHT BASE64"
+// usage: big-word WORD HEIGHT_PX MAX_WIDTH_PX "R;G;B"  ->  "WIDTH HEIGHT BASE64"
 import AppKit
 let a = CommandLine.arguments
-guard a.count == 4, let h = Double(a[2]), let maxW = Double(a[3]) else { exit(64) }
+guard a.count == 5, let h = Double(a[2]), let maxW = Double(a[3]) else { exit(64) }
+let rgb = a[4].split(separator: ";").compactMap { Double($0) }.map { CGFloat($0 / 255) }
+guard rgb.count == 3 else { exit(64) }
 func text(_ size: CGFloat) -> NSAttributedString {
   let base = NSFont.systemFont(ofSize: size, weight: .bold)
   let font = NSFont(descriptor: base.fontDescriptor.withDesign(.rounded) ?? base.fontDescriptor, size: size) ?? base
-  return NSAttributedString(string: a[1], attributes: [.font: font, .foregroundColor: NSColor(srgbRed: 0.89, green: 0.29, blue: 0.62, alpha: 1)])
+  return NSAttributedString(string: a[1], attributes: [.font: font, .foregroundColor: NSColor(srgbRed: rgb[0], green: rgb[1], blue: rgb[2], alpha: 1)])
 }
 var size = CGFloat(h * 0.62)
 var box = text(size).size()
