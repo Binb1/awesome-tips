@@ -1,6 +1,5 @@
 # The part all flashcards share. The card script sets TITLE, VOICE, COLOR (r;g;b),
-# SIDE (seconds per side), BELOW (rows used under the big word) and a draw function,
-# then sources this.
+# SIDE (seconds per side) and a draw function, then sources this.
 # space: turn the card now   s: hear $say   q: close
 zmodload zsh/datetime zsh/mathfunc
 INK=$'\e[38;2;'$COLOR'm' DIM=$'\e[2m' BOLD=$'\e[1m' OFF=$'\e[0m'
@@ -9,7 +8,6 @@ TEACHER=$1 # the script that opened the card, when there is one
 stty -echo -icanon
 printf '\e]2;%s\a\e[?25l' "$TITLE"
 trap 'printf "\e_Ga=d,q=2\e\\\e[?25h"' EXIT
-trap 'redraw=1' WINCH
 
 # Can this terminal show pictures? If not, the word is written as text.
 pictures=0
@@ -20,14 +18,17 @@ if [[ -x $HERE/bin/big-word ]]; then
 fi
 
 measure() {
-  local size; size=($(stty size)); ROWS=$size[1] COLS=$size[2]
+  SIZE=$(stty size); ROWS=${SIZE% *} COLS=${SIZE#* }
   printf '\e[16t'; local r= c # how big is a cell, in pixels
   while read -s -t 0.2 -k 1 c; do r+=$c; [[ $c == t ]] && break; done
   CH=16 CW=8; [[ $r =~ '6;([0-9]+);([0-9]+)t' ]] && CH=$match[1] CW=$match[2]
-  BIG=$(( ROWS >= 13 ? 5 : ROWS >= 9 ? 4 : 3 ))   # rows for the big word
-  TOP=$(( (ROWS - BIG - BELOW - 3) / 2 + 1 ))
-  local lowest=$((ROWS - 2 - BIG - BELOW)) # stay clear of the time bar
-  (( TOP > lowest )) && TOP=$lowest; (( TOP < 1 )) && TOP=1
+}
+
+place() { # center the card, with $1 rows under the big word, then the time bar
+  BIG=$((ROWS - $1 - 2)); (( BIG > 5 )) && BIG=5; (( BIG < 3 )) && BIG=3
+  TOP=$(( (ROWS - BIG - $1 - 2) / 2 + 1 )); (( TOP < 1 )) && TOP=1
+  BAR=$((TOP + BIG + $1 + 1)); (( BAR > ROWS )) && BAR=$ROWS
+  UNDER=$((TOP + BIG)) # first row under the word
 }
 
 center() { # row, visible text, style
@@ -56,13 +57,13 @@ bar() { # how much time is left, from 1 to 0
   local eighths=$(( int($1 * width * 8) )) line=
   repeat $((eighths / 8)); do line+=█; done
   (( eighths % 8 )) && line+=$parts[eighths%8]
-  printf '\e[%d;%dH%s%s%s\e[K' $((ROWS - 1)) $(( (COLS - width) / 2 + 1 )) "$INK" "$line" "$OFF"
+  printf '\e[%d;%dH%s%s%s\e[K' $BAR $(( (COLS - width) / 2 + 1 )) "$INK" "$line" "$OFF"
 }
 
-wipe() { redraw=0; measure; printf '\e_Ga=d,q=2\e\\\e[2J'; }
+wipe() { measure; printf '\e_Ga=d,q=2\e\\\e[2J'; }
 
 turn() { # wait for the time to pass, or a key
-  local start=$EPOCHREALTIME gone=0 key
+  local start=$EPOCHREALTIME gone=0 key ticks=0
   while (( gone < SIDE )); do
     bar $((1 - gone / SIDE))
     key=
@@ -73,7 +74,8 @@ turn() { # wait for the time to pass, or a key
         ' ') return ;;
       esac
     fi
-    (( redraw )) && draw
+    # Rex resizes the card when you first look at it. zsh misses that signal here, so check.
+    (( ++ticks % 3 == 0 )) && [[ $(stty size) != $SIZE ]] && draw
     gone=$((EPOCHREALTIME - start))
   done
 }

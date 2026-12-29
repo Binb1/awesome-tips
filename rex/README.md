@@ -57,7 +57,7 @@ toggles in the command palette (`cmd+p`):
   (`a gente fala`) with the whole tense, from `eu` to
   `eles/elas`. Same keys. It comes with 35 verbs in
   the presente, pretérito perfeito and imperfeito. Add verbs or tenses to
-  `portuguese-verbs.txt` (`verb|english|tense|eu|tu|você|nós|vocês`), which is
+  `portuguese-verbs.txt` (`verb|english|tense|eu|você|nós|vocês`), which is
   never overwritten either.
 
 The teachers share `teacher.lua` (when to show a card), `teacher-toggle.lua` and

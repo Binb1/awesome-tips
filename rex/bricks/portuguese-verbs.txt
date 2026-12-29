@@ -1,106 +1,106 @@
-# verb|english|tense|eu|tu|você, ele, a gente|nós|vocês, eles
-ser|to be (always)|presente|sou|és|é|somos|são
-ser|to be (always)|pretérito perfeito|fui|foste|foi|fomos|foram
-ser|to be (always)|imperfeito|era|eras|era|éramos|eram
-estar|to be (right now)|presente|estou|estás|está|estamos|estão
-estar|to be (right now)|pretérito perfeito|estive|estiveste|esteve|estivemos|estiveram
-estar|to be (right now)|imperfeito|estava|estavas|estava|estávamos|estavam
-ter|to have|presente|tenho|tens|tem|temos|têm
-ter|to have|pretérito perfeito|tive|tiveste|teve|tivemos|tiveram
-ter|to have|imperfeito|tinha|tinhas|tinha|tínhamos|tinham
-ir|to go|presente|vou|vais|vai|vamos|vão
-ir|to go|pretérito perfeito|fui|foste|foi|fomos|foram
-ir|to go|imperfeito|ia|ias|ia|íamos|iam
-fazer|to do, to make|presente|faço|fazes|faz|fazemos|fazem
-fazer|to do, to make|pretérito perfeito|fiz|fizeste|fez|fizemos|fizeram
-fazer|to do, to make|imperfeito|fazia|fazias|fazia|fazíamos|faziam
-poder|can|presente|posso|podes|pode|podemos|podem
-poder|can|pretérito perfeito|pude|pudeste|pôde|pudemos|puderam
-poder|can|imperfeito|podia|podias|podia|podíamos|podiam
-querer|to want|presente|quero|queres|quer|queremos|querem
-querer|to want|pretérito perfeito|quis|quiseste|quis|quisemos|quiseram
-querer|to want|imperfeito|queria|querias|queria|queríamos|queriam
-dizer|to say|presente|digo|dizes|diz|dizemos|dizem
-dizer|to say|pretérito perfeito|disse|disseste|disse|dissemos|disseram
-dizer|to say|imperfeito|dizia|dizias|dizia|dizíamos|diziam
-saber|to know (a fact)|presente|sei|sabes|sabe|sabemos|sabem
-saber|to know (a fact)|pretérito perfeito|soube|soubeste|soube|soubemos|souberam
-saber|to know (a fact)|imperfeito|sabia|sabias|sabia|sabíamos|sabiam
-ver|to see|presente|vejo|vês|vê|vemos|veem
-ver|to see|pretérito perfeito|vi|viste|viu|vimos|viram
-ver|to see|imperfeito|via|vias|via|víamos|viam
-vir|to come|presente|venho|vens|vem|vimos|vêm
-vir|to come|pretérito perfeito|vim|vieste|veio|viemos|vieram
-vir|to come|imperfeito|vinha|vinhas|vinha|vínhamos|vinham
-dar|to give|presente|dou|dás|dá|damos|dão
-dar|to give|pretérito perfeito|dei|deste|deu|demos|deram
-dar|to give|imperfeito|dava|davas|dava|dávamos|davam
-trazer|to bring|presente|trago|trazes|traz|trazemos|trazem
-trazer|to bring|pretérito perfeito|trouxe|trouxeste|trouxe|trouxemos|trouxeram
-trazer|to bring|imperfeito|trazia|trazias|trazia|trazíamos|traziam
-pôr|to put|presente|ponho|pões|põe|pomos|põem
-pôr|to put|pretérito perfeito|pus|puseste|pôs|pusemos|puseram
-pôr|to put|imperfeito|punha|punhas|punha|púnhamos|punham
-ler|to read|presente|leio|lês|lê|lemos|leem
-ler|to read|pretérito perfeito|li|leste|leu|lemos|leram
-ler|to read|imperfeito|lia|lias|lia|líamos|liam
-sair|to go out|presente|saio|sais|sai|saímos|saem
-sair|to go out|pretérito perfeito|saí|saíste|saiu|saímos|saíram
-sair|to go out|imperfeito|saía|saías|saía|saíamos|saíam
-pedir|to ask for|presente|peço|pedes|pede|pedimos|pedem
-pedir|to ask for|pretérito perfeito|pedi|pediste|pediu|pedimos|pediram
-pedir|to ask for|imperfeito|pedia|pedias|pedia|pedíamos|pediam
-dormir|to sleep|presente|durmo|dormes|dorme|dormimos|dormem
-dormir|to sleep|pretérito perfeito|dormi|dormiste|dormiu|dormimos|dormiram
-dormir|to sleep|imperfeito|dormia|dormias|dormia|dormíamos|dormiam
-ouvir|to hear|presente|ouço|ouves|ouve|ouvimos|ouvem
-ouvir|to hear|pretérito perfeito|ouvi|ouviste|ouviu|ouvimos|ouviram
-ouvir|to hear|imperfeito|ouvia|ouvias|ouvia|ouvíamos|ouviam
-perder|to lose|presente|perco|perdes|perde|perdemos|perdem
-perder|to lose|pretérito perfeito|perdi|perdeste|perdeu|perdemos|perderam
-perder|to lose|imperfeito|perdia|perdias|perdia|perdíamos|perdiam
-conseguir|to manage to|presente|consigo|consegues|consegue|conseguimos|conseguem
-conseguir|to manage to|pretérito perfeito|consegui|conseguiste|conseguiu|conseguimos|conseguiram
-conseguir|to manage to|imperfeito|conseguia|conseguias|conseguia|conseguíamos|conseguiam
-conhecer|to know (someone)|presente|conheço|conheces|conhece|conhecemos|conhecem
-conhecer|to know (someone)|pretérito perfeito|conheci|conheceste|conheceu|conhecemos|conheceram
-conhecer|to know (someone)|imperfeito|conhecia|conhecias|conhecia|conhecíamos|conheciam
-ficar|to stay, to become|presente|fico|ficas|fica|ficamos|ficam
-ficar|to stay, to become|pretérito perfeito|fiquei|ficaste|ficou|ficamos|ficaram
-ficar|to stay, to become|imperfeito|ficava|ficavas|ficava|ficávamos|ficavam
-chegar|to arrive|presente|chego|chegas|chega|chegamos|chegam
-chegar|to arrive|pretérito perfeito|cheguei|chegaste|chegou|chegamos|chegaram
-chegar|to arrive|imperfeito|chegava|chegavas|chegava|chegávamos|chegavam
-pagar|to pay|presente|pago|pagas|paga|pagamos|pagam
-pagar|to pay|pretérito perfeito|paguei|pagaste|pagou|pagamos|pagaram
-pagar|to pay|imperfeito|pagava|pagavas|pagava|pagávamos|pagavam
-abrir|to open|presente|abro|abres|abre|abrimos|abrem
-abrir|to open|pretérito perfeito|abri|abriste|abriu|abrimos|abriram
-abrir|to open|imperfeito|abria|abrias|abria|abríamos|abriam
-achar|to think, to find|presente|acho|achas|acha|achamos|acham
-achar|to think, to find|pretérito perfeito|achei|achaste|achou|achamos|acharam
-achar|to think, to find|imperfeito|achava|achavas|achava|achávamos|achavam
-beber|to drink|presente|bebo|bebes|bebe|bebemos|bebem
-beber|to drink|pretérito perfeito|bebi|bebeste|bebeu|bebemos|beberam
-beber|to drink|imperfeito|bebia|bebias|bebia|bebíamos|bebiam
-comer|to eat|presente|como|comes|come|comemos|comem
-comer|to eat|pretérito perfeito|comi|comeste|comeu|comemos|comeram
-comer|to eat|imperfeito|comia|comias|comia|comíamos|comiam
-entender|to understand|presente|entendo|entendes|entende|entendemos|entendem
-entender|to understand|pretérito perfeito|entendi|entendeste|entendeu|entendemos|entenderam
-entender|to understand|imperfeito|entendia|entendias|entendia|entendíamos|entendiam
-falar|to speak|presente|falo|falas|fala|falamos|falam
-falar|to speak|pretérito perfeito|falei|falaste|falou|falamos|falaram
-falar|to speak|imperfeito|falava|falavas|falava|falávamos|falavam
-gostar|to like|presente|gosto|gostas|gosta|gostamos|gostam
-gostar|to like|pretérito perfeito|gostei|gostaste|gostou|gostamos|gostaram
-gostar|to like|imperfeito|gostava|gostavas|gostava|gostávamos|gostavam
-morar|to live|presente|moro|moras|mora|moramos|moram
-morar|to live|pretérito perfeito|morei|moraste|morou|moramos|moraram
-morar|to live|imperfeito|morava|moravas|morava|morávamos|moravam
-precisar|to need|presente|preciso|precisas|precisa|precisamos|precisam
-precisar|to need|pretérito perfeito|precisei|precisaste|precisou|precisamos|precisaram
-precisar|to need|imperfeito|precisava|precisavas|precisava|precisávamos|precisavam
-trabalhar|to work|presente|trabalho|trabalhas|trabalha|trabalhamos|trabalham
-trabalhar|to work|pretérito perfeito|trabalhei|trabalhaste|trabalhou|trabalhamos|trabalharam
-trabalhar|to work|imperfeito|trabalhava|trabalhavas|trabalhava|trabalhávamos|trabalhavam
+# verb|english|tense|eu|você, ele, a gente|nós|vocês, eles
+ser|to be (always)|presente|sou|é|somos|são
+ser|to be (always)|pretérito perfeito|fui|foi|fomos|foram
+ser|to be (always)|imperfeito|era|era|éramos|eram
+estar|to be (right now)|presente|estou|está|estamos|estão
+estar|to be (right now)|pretérito perfeito|estive|esteve|estivemos|estiveram
+estar|to be (right now)|imperfeito|estava|estava|estávamos|estavam
+ter|to have|presente|tenho|tem|temos|têm
+ter|to have|pretérito perfeito|tive|teve|tivemos|tiveram
+ter|to have|imperfeito|tinha|tinha|tínhamos|tinham
+ir|to go|presente|vou|vai|vamos|vão
+ir|to go|pretérito perfeito|fui|foi|fomos|foram
+ir|to go|imperfeito|ia|ia|íamos|iam
+fazer|to do, to make|presente|faço|faz|fazemos|fazem
+fazer|to do, to make|pretérito perfeito|fiz|fez|fizemos|fizeram
+fazer|to do, to make|imperfeito|fazia|fazia|fazíamos|faziam
+poder|can|presente|posso|pode|podemos|podem
+poder|can|pretérito perfeito|pude|pôde|pudemos|puderam
+poder|can|imperfeito|podia|podia|podíamos|podiam
+querer|to want|presente|quero|quer|queremos|querem
+querer|to want|pretérito perfeito|quis|quis|quisemos|quiseram
+querer|to want|imperfeito|queria|queria|queríamos|queriam
+dizer|to say|presente|digo|diz|dizemos|dizem
+dizer|to say|pretérito perfeito|disse|disse|dissemos|disseram
+dizer|to say|imperfeito|dizia|dizia|dizíamos|diziam
+saber|to know (a fact)|presente|sei|sabe|sabemos|sabem
+saber|to know (a fact)|pretérito perfeito|soube|soube|soubemos|souberam
+saber|to know (a fact)|imperfeito|sabia|sabia|sabíamos|sabiam
+ver|to see|presente|vejo|vê|vemos|veem
+ver|to see|pretérito perfeito|vi|viu|vimos|viram
+ver|to see|imperfeito|via|via|víamos|viam
+vir|to come|presente|venho|vem|vimos|vêm
+vir|to come|pretérito perfeito|vim|veio|viemos|vieram
+vir|to come|imperfeito|vinha|vinha|vínhamos|vinham
+dar|to give|presente|dou|dá|damos|dão
+dar|to give|pretérito perfeito|dei|deu|demos|deram
+dar|to give|imperfeito|dava|dava|dávamos|davam
+trazer|to bring|presente|trago|traz|trazemos|trazem
+trazer|to bring|pretérito perfeito|trouxe|trouxe|trouxemos|trouxeram
+trazer|to bring|imperfeito|trazia|trazia|trazíamos|traziam
+pôr|to put|presente|ponho|põe|pomos|põem
+pôr|to put|pretérito perfeito|pus|pôs|pusemos|puseram
+pôr|to put|imperfeito|punha|punha|púnhamos|punham
+ler|to read|presente|leio|lê|lemos|leem
+ler|to read|pretérito perfeito|li|leu|lemos|leram
+ler|to read|imperfeito|lia|lia|líamos|liam
+sair|to go out|presente|saio|sai|saímos|saem
+sair|to go out|pretérito perfeito|saí|saiu|saímos|saíram
+sair|to go out|imperfeito|saía|saía|saíamos|saíam
+pedir|to ask for|presente|peço|pede|pedimos|pedem
+pedir|to ask for|pretérito perfeito|pedi|pediu|pedimos|pediram
+pedir|to ask for|imperfeito|pedia|pedia|pedíamos|pediam
+dormir|to sleep|presente|durmo|dorme|dormimos|dormem
+dormir|to sleep|pretérito perfeito|dormi|dormiu|dormimos|dormiram
+dormir|to sleep|imperfeito|dormia|dormia|dormíamos|dormiam
+ouvir|to hear|presente|ouço|ouve|ouvimos|ouvem
+ouvir|to hear|pretérito perfeito|ouvi|ouviu|ouvimos|ouviram
+ouvir|to hear|imperfeito|ouvia|ouvia|ouvíamos|ouviam
+perder|to lose|presente|perco|perde|perdemos|perdem
+perder|to lose|pretérito perfeito|perdi|perdeu|perdemos|perderam
+perder|to lose|imperfeito|perdia|perdia|perdíamos|perdiam
+conseguir|to manage to|presente|consigo|consegue|conseguimos|conseguem
+conseguir|to manage to|pretérito perfeito|consegui|conseguiu|conseguimos|conseguiram
+conseguir|to manage to|imperfeito|conseguia|conseguia|conseguíamos|conseguiam
+conhecer|to know (someone)|presente|conheço|conhece|conhecemos|conhecem
+conhecer|to know (someone)|pretérito perfeito|conheci|conheceu|conhecemos|conheceram
+conhecer|to know (someone)|imperfeito|conhecia|conhecia|conhecíamos|conheciam
+ficar|to stay, to become|presente|fico|fica|ficamos|ficam
+ficar|to stay, to become|pretérito perfeito|fiquei|ficou|ficamos|ficaram
+ficar|to stay, to become|imperfeito|ficava|ficava|ficávamos|ficavam
+chegar|to arrive|presente|chego|chega|chegamos|chegam
+chegar|to arrive|pretérito perfeito|cheguei|chegou|chegamos|chegaram
+chegar|to arrive|imperfeito|chegava|chegava|chegávamos|chegavam
+pagar|to pay|presente|pago|paga|pagamos|pagam
+pagar|to pay|pretérito perfeito|paguei|pagou|pagamos|pagaram
+pagar|to pay|imperfeito|pagava|pagava|pagávamos|pagavam
+abrir|to open|presente|abro|abre|abrimos|abrem
+abrir|to open|pretérito perfeito|abri|abriu|abrimos|abriram
+abrir|to open|imperfeito|abria|abria|abríamos|abriam
+achar|to think, to find|presente|acho|acha|achamos|acham
+achar|to think, to find|pretérito perfeito|achei|achou|achamos|acharam
+achar|to think, to find|imperfeito|achava|achava|achávamos|achavam
+beber|to drink|presente|bebo|bebe|bebemos|bebem
+beber|to drink|pretérito perfeito|bebi|bebeu|bebemos|beberam
+beber|to drink|imperfeito|bebia|bebia|bebíamos|bebiam
+comer|to eat|presente|como|come|comemos|comem
+comer|to eat|pretérito perfeito|comi|comeu|comemos|comeram
+comer|to eat|imperfeito|comia|comia|comíamos|comiam
+entender|to understand|presente|entendo|entende|entendemos|entendem
+entender|to understand|pretérito perfeito|entendi|entendeu|entendemos|entenderam
+entender|to understand|imperfeito|entendia|entendia|entendíamos|entendiam
+falar|to speak|presente|falo|fala|falamos|falam
+falar|to speak|pretérito perfeito|falei|falou|falamos|falaram
+falar|to speak|imperfeito|falava|falava|falávamos|falavam
+gostar|to like|presente|gosto|gosta|gostamos|gostam
+gostar|to like|pretérito perfeito|gostei|gostou|gostamos|gostaram
+gostar|to like|imperfeito|gostava|gostava|gostávamos|gostavam
+morar|to live|presente|moro|mora|moramos|moram
+morar|to live|pretérito perfeito|morei|morou|moramos|moraram
+morar|to live|imperfeito|morava|morava|morávamos|moravam
+precisar|to need|presente|preciso|precisa|precisamos|precisam
+precisar|to need|pretérito perfeito|precisei|precisou|precisamos|precisaram
+precisar|to need|imperfeito|precisava|precisava|precisávamos|precisavam
+trabalhar|to work|presente|trabalho|trabalha|trabalhamos|trabalham
+trabalhar|to work|pretérito perfeito|trabalhei|trabalhou|trabalhamos|trabalharam
+trabalhar|to work|imperfeito|trabalhava|trabalhava|trabalhávamos|trabalhavam

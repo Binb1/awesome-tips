@@ -6,5 +6,5 @@ dofile(os.getenv("HOME") .. "/.config/rex/bricks/teacher.lua"){
   label  = "Portuguese teacher",
   script = "portuguese-teacher.lua",
   cards  = "portuguese-cards.sh",
-  bounds = { 0.71, 0.32, 0.27, 0.32 }, -- right, just below the Thai card
+  bounds = { 0.71, 0.32, 0.27, 0.27 }, -- right, just below the Thai card
 }
