@@ -1,6 +1,7 @@
 #!/bin/sh
 # Install the Rex config and preferences from this folder.
 #   init.lua     -> ~/.config/rex/init.lua (keybindings), reloaded live
+#   bricks/      -> ~/.config/rex/bricks (palette plugins), Swift helpers built here
 #   themes.json  -> Rex custom themes (latte-custom light / mocha-custom dark)
 #   defaults     -> theme selection + the terminal rendering switches
 # Theme/preference changes are read when the Rex app launches: quit and reopen
@@ -10,6 +11,24 @@ D=$(cd "$(dirname "$0")" && pwd)
 APP=com.superlogical.rex
 
 mkdir -p ~/.config/rex
+
+# Bricks go in before init.lua, which loads them.
+B=~/.config/rex/bricks
+mkdir -p "$B/src" "$B/bin"
+cp "$D"/bricks/*.lua "$D"/bricks/*.sh "$B/"
+[ -f "$B/thai-cards.txt" ] || cp "$D/bricks/thai-cards.txt" "$B/" # keep your own words
+for name in pixelate thai-png; do
+  src="$D/bricks/src/$name.swift"
+  # Only rebuild when the source changed.
+  if [ -x "$B/bin/$name" ] && cmp -s "$src" "$B/src/$name.swift"; then continue; fi
+  if swiftc -O -swift-version 5 "$src" -o "$B/bin/$name.new"; then
+    mv "$B/bin/$name.new" "$B/bin/$name"
+    cp "$src" "$B/src/$name.swift"
+  else
+    echo "Rex: couldn't build $name (needs the Xcode command line tools: xcode-select --install)" >&2
+  fi
+done
+
 cp "$D/init.lua" ~/.config/rex/init.lua
 
 hex=$(python3 - "$D/themes.json" <<'PY'

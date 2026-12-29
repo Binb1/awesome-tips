@@ -35,6 +35,27 @@ Rex keeps everything except keybindings in `defaults` under
 | `Workspace.usesPaneGlass` | `false` | flat panes |
 | `Workspace.inactivePaneFadeMode` | `none` | inactive panes keep full colour |
 
+## Bricks
+
+Small Lua plugins in `bricks/`, loaded at the end of `init.lua`. Both are
+toggles in the command palette (`cmd+p`):
+
+- **Pixelate: On / Off** scrambles the text of every pane but the active one,
+  plus project and tab names. Icons, machine names, the palette and the Thai
+  cards stay clear. It's a click-through overlay (`src/pixelate.swift`) on top
+  of the Rex window, and it needs the Screen Recording permission.
+  Share your **full screen**, not just the Rex window: the overlay is a separate
+  window, so a window-only share shows everything. New text can also show for a
+  split second. It's for calls and videos, not for protecting passwords or keys.
+- **Thai Teacher: On / Off** pops up flashcards in the top right corner while
+  an agent works, and closes them when one is done or needs you. Click the card,
+  then `space` turns it, `s` says the word, `q` closes it. Add words to
+  `~/.config/rex/bricks/thai-cards.txt` (`thai|sound|english`); `apply.sh` never
+  overwrites that file.
+
+`apply.sh` builds the two Swift helpers with `swiftc`, so it needs the Xcode
+command line tools.
+
 ## Install
 
 ```sh
